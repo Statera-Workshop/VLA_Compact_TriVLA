@@ -1,0 +1,17 @@
+{
+ "name": "rob4_trivla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4479,
+ "chance": 0.8008,
+ "first10_loss": 0.86979,
+ "last10_loss": 0.19414,
+ "gpu_h": 0.184,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 17:54",
+ "notes": "TriVLA (Liu et al. 2025): scene features, one-step features of a video dynamics model and a flow-matching policy that reads both; open loop, normalised actions; with the images of other frames 0.9618 (information); 25.1 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.4 GiB; seed 777"
+}
